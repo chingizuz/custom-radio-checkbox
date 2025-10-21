@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+span, a, label {
+    display: inline-block;
+}
+.form {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.box {
+    border: 3px solid #003D7A;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+.title {
+    text-align: right;
+    font-size: 24px;
+    padding: 3px 10px;
+}
+.row:not(:last-of-type) {
+    margin-bottom: 15px;
+}
+.label {
+    font-size: 22px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    color: #003D7A;
+}
+.labeltext {
+    margin-left: 7px;
+}
+.inp {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    scale: 0;
+}
+.myinp {
+    width: 33px;
+    height: 33px;
+    border: 2px solid #D97199;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transition: 0.2s all linear;
+}
+.inp:checked ~ .myinp {
+    border-color: #255258;
+}
+.myinp::before {
+    position: absolute;
+    content: '';
+    width: 17px;
+    height: 17px;
+    background-color: #255258;
+    border-radius: 50%;
+    scale: 0;
+    transition: 0.2s all linear;
+}
+.inp:checked ~ .myinp::before {
+    scale: 1;
+}
+.square {
+    width: 33px;
+    height: 33px;
+    border: 2px solid #D97199;
+    color: #255258;
+    font-size: 22px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s all linear;
+}
+.checkicon {
+    rotate: -20deg;
+    scale: 0;
+    transition: 0.2s all linear;
+}
+.inp:checked ~ .square {
+    border-color: #255258;
+}
+.inp:checked ~ .square > .checkicon {
+    rotate: 0deg;
+    scale: 1;
+}
+.button {
+    border: 2px solid #003D7A;
+    color: #003D7A;
+    padding: 7px 25px;
+    font-size: 20px;
+    background-color: transparent;
+    cursor: pointer;
+    transition: 0.2s all linear;
+}
+.button:hover {
+    background-color: #003D7A;
+    color: #CBEA3E;
+}
+
+@media screen and (max-width: 570px) {
+    .form {
+        margin: 0;
+    }
+    .box {
+        border-width: 2px;
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+    .title {
+        font-size: 21px;
+    }
+    .label {
+        font-size: 19px;
+    }
+    .checkicon {
+        font-size: 17px;
+    }
+    .myinp, .square {
+        width: 28px;
+        height: 28px;
+    }
+    .labeltext {
+        margin-left: 5px;
+    }
+    .button {
+        font-size: 18px;
+        padding: 6px 18px;
+    }
+}
+@media screen and (max-width: 400px) {
+    .form {
+        padding: 10px;
+    }
+    .box {
+        padding: 15px;
+        border-width: 1px;
+    }
+    .button {
+        border-width: 1px;
+    }
+    .label {
+        font-size: 16px;
+    }
+    .myinp, .square {
+        width: 24px;
+        height: 24px;
+    }
+    .labeltext {
+        margin-left: 3px;
+    }
+    .myinp::before {
+        width: 12px;
+        height: 12px;
+    }
+    .checkicon {
+        font-size: 15px;
+    }
+    .title {
+        font-size: 18px;
+        text-align: center;
+    }
+    .button {
+        font-size: 16px;
+    }
+}

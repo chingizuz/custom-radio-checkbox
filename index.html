@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="form" action="https://echo.htmlacademy.ru/">
+        <fieldset class="box">
+            <legend class="title">Yoqtirgan faningiz:</legend>    
+            <div class="row">
+                <label class="label" for="mathinput">
+                    <input class="inp" id="mathinput" name="fanlar" value="math" type="radio">
+                    <span class="myinp"></span>
+                    <span class="labeltext">Matematika</span>
+                </label>
+            </div>
+            <div class="row">
+                <label class="label" for="pyhinput">
+                    <input class="inp" id="pyhinput" name="fanlar" value="physics" type="radio">
+                    <span class="myinp"></span>
+                    <span class="labeltext">Fizika</span>
+                </label>
+            </div>
+            <div class="row">
+                <label class="label" for="enginput">
+                    <input checked class="inp" id="enginput" name="fanlar" value="english" type="radio">
+                    <span class="myinp"></span>
+                    <span class="labeltext">Ingliz tili</span>
+                </label>
+            </div>
+        </fieldset>
+        <fieldset class="box">
+            <legend class="title">Yoqtirgan sport turingiz:</legend>
+            <div class="row">
+                <label for="karate" class="label">
+                    <input id="karate" class="inp" name="karate" type="checkbox">
+                    <span class="square">
+                        <i class="fa-solid fa-check checkicon"></i>
+                    </span>
+                    <span class="labeltext">Karate</span>
+                </label>
+            </div>
+            <div class="row">
+                <label for="soccer" class="label">
+                    <input checked id="soccer" class="inp" name="soccer" type="checkbox">
+                    <span class="square">
+                        <i class="fa-solid fa-check checkicon"></i>
+                    </span>
+                    <span class="labeltext">Futbol</span>
+                </label>
+            </div>
+            <div class="row">
+                <label for="basketball" class="label">
+                    <input id="basketball" class="inp" name="basketball" type="checkbox">
+                    <span class="square">
+                        <i class="fa-solid fa-check checkicon"></i>
+                    </span>
+                    <span class="labeltext">Basketbol</span>
+                </label>
+            </div>
+            <div class="row">
+                <label for="volleyball" class="label">
+                    <input id="volleyball" class="inp" name="volleyball" type="checkbox">
+                    <span class="square">
+                        <i class="fa-solid fa-check checkicon"></i>
+                    </span>
+                    <span class="labeltext">Volleybol</span>
+                </label>
+            </div>
+        </fieldset>
+        <button class="button" type="submit">Submit</button>
+    </form>
+</body>
+</html>
